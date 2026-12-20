@@ -9,6 +9,7 @@ List applications which I'm using on my Macbook :D
 - ~[Todoist](https://todoist.com/) - Todo Tasks Manager~ - For Time & Tasks management, I use Obsidian (with [Daily notes](https://www.youtube.com/watch?v=OFFTIIUDNK4&ab_channel=JohnMavrickCh.)) & [Google Calendar](https://calendar.google.com/)
 - [Spectacle](https://www.spectacleapp.com/) - Window control
 - [Karabiner](https://pqrs.org/osx/karabiner/) - Keyboard remapping, use [goku](https://github.com/yqrashawn/GokuRakuJoudo) for configuration
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - ~[Keyboard Maestro](https://www.keyboardmaestro.com/main/) - Automation tool~ - Simple hotkey daemon with [skhd](https://github.com/koekeishiya/skhd) - Refer my [skhdrc](https://github.com/ttuan/dotfiles/blob/master/skhd/skhdrc) :D
 - ~[Fantastical](https://flexibits.com/fantastical) - Calendar~
 - ~[Contexts](https://contexts.co/) - Window switcher~ - For windows switcher, I
